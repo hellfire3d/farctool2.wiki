@@ -28,7 +28,9 @@ The kind will reflect the format that farctool2 will generate. If GTF is selecte
 This is where things get a little more complicated. If you use the Decompressinator on a file, you will receive (in the same directory) a .txt file that says the version number of the original file. It is IMPORTANT that you copy this information 1:1 from your original file because the version number is what tells the game how to parse its model/level/plan formats. If you replace the version number with something significantly higher or lower than the original data file contained, your game **WILL** crash.
 
 If you don't want to use the Decompressinator, the version number is contained at 0x4, as demonstrated below:
+
 ![](http://puu.sh/AaOPm.png)
+
 In the case of this image, the version number is **00000235**.
 
 ## Dependencies
