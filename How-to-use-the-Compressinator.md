@@ -1,7 +1,7 @@
 # Introduction
 ![](http://puu.sh/AaNYT.png)
 
-With farctool2.1, there is a new tool available in _Tools > The Compressinator.._
+With farctool2.1, there is a fancy new tool available in **Tools > The Compressinator..**
 
 The Compressinator is a tool intended for the compilation of LBP Data files. 
 
